@@ -8,3 +8,6 @@ font = "monospace"
 
 [server]
 headless = true
+
+[browser]
+gatherUsageStats = false
