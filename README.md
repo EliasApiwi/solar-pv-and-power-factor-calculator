@@ -21,7 +21,7 @@ Built with Python and Streamlit. No database, no accounts: the app is stateless 
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/EliasApiwi/solar-pv-and-power-factor-calculator.git
+git clone https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator.git
 cd solar-pv-and-power-factor-calculator
 
 python3 -m venv .venv
